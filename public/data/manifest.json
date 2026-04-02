@@ -1,0 +1,9 @@
+{
+  "questionnaires": ["weekly-checkin.json", "attachment-snapshot.json"],
+  "systemModels": [
+    "conflict-escalation.json",
+    "repair-balance.json",
+    "bids-connection.json",
+    "joint-attractor.json"
+  ]
+}

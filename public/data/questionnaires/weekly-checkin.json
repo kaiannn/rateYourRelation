@@ -1,0 +1,33 @@
+{
+  "id": "weekly-checkin",
+  "title": "双周节律检视",
+  "description": "用于和伴侣各自填写后对照讨论，不追求「正确分数」。可在 public/data/questionnaires 复制本文件并改写以扩展题库。",
+  "tags": ["节律", "轻量"],
+  "questions": [
+    {
+      "id": "q1",
+      "text": "过去两周，我感到被尊重与被倾听的程度？",
+      "type": "likert",
+      "scale": { "min": 1, "max": 7, "minLabel": "很低", "maxLabel": "很高" }
+    },
+    {
+      "id": "q2",
+      "text": "冲突出现后，我们尝试「修复」或缓和的频率？",
+      "type": "likert",
+      "scale": { "min": 1, "max": 7, "minLabel": "几乎没有", "maxLabel": "经常" }
+    },
+    {
+      "id": "q3",
+      "text": "我是否更容易注意到对方的「投标」（示好、求关注的小动作）？",
+      "type": "likert",
+      "scale": { "min": 1, "max": 7, "minLabel": "更难", "maxLabel": "更容易" }
+    },
+    {
+      "id": "q4",
+      "text": "哪一件事最让你感到被滋养或被消耗？（一句话）",
+      "type": "text",
+      "optional": true,
+      "hint": "可写具体场景，便于之后回顾趋势。"
+    }
+  ]
+}

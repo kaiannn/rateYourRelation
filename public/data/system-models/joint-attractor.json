@@ -1,0 +1,44 @@
+{
+  "id": "joint-attractor",
+  "title": "共同吸引子与个体吸引子",
+  "subtitle": "动态系统视角下的「稳态」与协调成本",
+  "references": [
+    "Frontiers in Psychology 等：将伴侣系统视为交互动力系统，联合吸引子（joint attractors）描述互动模式趋向的稳定状态",
+    "Gottman 等：婚姻互动的非线性差分方程建模（数学层）——此处仅保留概念层叙事"
+  ],
+  "narrative": "在「动态系统」语言里，个体在维持自我连续性的同时参与互动；当双人模式反复回到某种可预测状态，可粗略理解为「吸引子」——不一定是「幸福」，也可能是「冷战—和好—再冷战」。\n\n「联合吸引子」强调：稳定模式属于「二人耦合系统」，改变往往需要同步扰动（新仪式、新分工、新回应脚本），单方面的意志力可能不足以搬动系统。\n\n这与系统动力学的「存量—流量—延迟」一致：短期行为改变若未持续，系统会滑回旧吸引子域。扩展模型时，可把「旧脚本」与「新脚本」画成 competing loops，观察哪条回路在日常里被更强地强化。",
+  "stocks_note": "可把「身份叙事」（我是谁、我们在爱里各自扮演什么）当作慢存量：它决定你对同一句话的解读方式。",
+  "loops": [
+    {
+      "id": "j1",
+      "name": "旧脚本的自证",
+      "type": "R",
+      "summary": "互动按旧脚本解读 → 强化旧叙事 → 下一轮更易触发同一脚本。",
+      "intervention": "引入「第三物」：共同项目、外部教练、或书面约定，打破单一解释框架。"
+    },
+    {
+      "id": "j2",
+      "name": "协调与个体边界的拉扯",
+      "type": "B",
+      "summary": "过度融合提高焦虑，适度边界降低吞噬感，系统回到可承受的亲密距离。",
+      "intervention": "区分「亲近需求」与「监控需求」；用时间表保障可预期的独处与相聚。"
+    }
+  ],
+  "diagram": {
+    "width": 520,
+    "height": 300,
+    "nodes": [
+      { "id": "self", "label": "个体吸引子\n(自我节律)", "kind": "stock", "x": 130, "y": 110 },
+      { "id": "joint", "label": "联合吸引子\n(互动模式)", "kind": "stock", "x": 360, "y": 110 },
+      { "id": "coord", "label": "协调努力", "kind": "flow", "x": 250, "y": 220 },
+      { "id": "cost", "label": "协调成本/\n认知负荷", "kind": "variable", "x": 400, "y": 230 }
+    ],
+    "edges": [
+      { "from": "self", "to": "joint", "polarity": "+", "label": "耦合" },
+      { "from": "joint", "to": "coord", "polarity": "+", "label": "扰动需求" },
+      { "from": "coord", "to": "joint", "polarity": "+", "label": "移向新稳态" },
+      { "from": "coord", "to": "cost", "polarity": "+", "label": "" },
+      { "from": "cost", "to": "coord", "polarity": "-", "label": "抑制" }
+    ]
+  }
+}

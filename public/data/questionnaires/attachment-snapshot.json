@@ -1,0 +1,30 @@
+{
+  "id": "attachment-snapshot",
+  "title": "安全感快照（非临床量表）",
+  "description": "改编自常见依恋维度口语化问法，仅供自我觉察；正式评估需专业量表与施测。扩展：在同一目录新增 JSON 并在 manifest 中登记文件名。",
+  "tags": ["依恋", "快照"],
+  "questions": [
+    {
+      "id": "a1",
+      "text": "当我情绪低落时，我有多大把握对方会回应我？",
+      "type": "likert",
+      "scale": { "min": 1, "max": 7, "minLabel": "没把握", "maxLabel": "很有把握" }
+    },
+    {
+      "id": "a2",
+      "text": "我担心「说真话会让关系变糟」的程度？",
+      "type": "likert",
+      "scale": { "min": 1, "max": 7, "minLabel": "几乎不担心", "maxLabel": "非常担心" }
+    },
+    {
+      "id": "a3",
+      "text": "本周我更偏向哪种状态？",
+      "type": "single_choice",
+      "choices": [
+        { "value": "seek", "label": "更想靠近、确认连接" },
+        { "value": "avoid", "label": "更想独处、减少互动" },
+        { "value": "mixed", "label": "两者交替 / 说不清" }
+      ]
+    }
+  ]
+}
